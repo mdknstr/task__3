@@ -1,3 +1,7 @@
+# Ссылка на скринкаст
+
+https://drive.google.com/file/d/1RdZ1a3GwclfdoZPokPUBNsSFLuvCgBEH/view?usp=drive_link
+
 # Trip Agent
 
 Стартовый шаблон к заданию 3 «Управляемый ИИ-агент» программы «Продвинутая разработка и тестирование ИИ-агентов».
